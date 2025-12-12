@@ -1,0 +1,88 @@
+body{
+    background-image: linear-gradient(to left, rgb(241, 183, 111),rgb(236, 135, 146), rgb(175, 97, 247));
+}
+
+h1{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    color: rgb(201, 13, 201);
+    font-size: 55px;
+    text-shadow: 2px -2px 3px blue ;
+}
+
+img{
+    width: 222px;
+    height: 180px;
+    border: 5px solid rgb(214, 49, 49);
+    box-shadow: -3px -3px 10px rgb(16, 241, 4);
+}
+
+hr{
+    width: 90%;
+    height: 5px;
+    background: linear-gradient(to right,
+      gold 0%,
+      gold 33.33%,
+      white 33.33%,
+      white 66.66%,
+      blue 66.66%,
+      blue 100%
+    );
+}
+
+h2{
+   color: rgb(20, 118, 145);
+}
+
+h3{
+    color: brown;
+}
+
+h4{
+    color: rgb(2, 10, 125);
+}
+
+p, ul, ol{
+    text-align: center;
+    font-size: 15px;
+    background-color: rgb(66, 64, 64);
+    color: lightcyan;
+    width: 65%;
+    padding: 20px 20px 25px;
+    border-radius: 50px;
+    box-shadow: 5px -5px 10px rgb(23, 213, 112);
+   
+    }
+
+li{
+    list-style-position: inside;
+}
+
+iframe{
+    border-radius: 10px;
+    border: 5px solid rgb(214, 49, 49);
+    
+}
+
+
+table,th,td{
+    
+    border: 2px solid maroon;
+    border-collapse: collapse;
+    font-size: 15px;
+    padding: 5px 5px 5px;
+    
+    }
+
+th{
+    color: darkmagenta;
+    background-color: lightblue;
+    text-align: left;
+    
+}
+
+table{
+    text-align: center;
+}
+
+
